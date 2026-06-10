@@ -1,5 +1,5 @@
 app_name = "acgc"
-app_title = "Monthly Progress Observation"
+app_title = "ACGC"
 app_publisher = "Divya"
 app_description = "Monthly Progress Observation"
 app_email = "divya.p@groupteampro.com"
@@ -15,7 +15,7 @@ app_license = "mit"
 # 	{
 # 		"name": "acgc",
 # 		"logo": "/assets/acgc/logo.png",
-# 		"title": "Monthly Progress Observation",
+# 		"title": "ACGC",
 # 		"route": "/acgc",
 # 		"has_permission": "acgc.api.permission.has_app_permission"
 # 	}
