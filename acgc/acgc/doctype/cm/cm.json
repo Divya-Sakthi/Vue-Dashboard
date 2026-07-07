@@ -1,0 +1,59 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-06-10 13:59:06.365577",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "subject",
+  "scheduled",
+  "column_break_lkhh",
+  "accomplished",
+  "outstanding"
+ ],
+ "fields": [
+  {
+   "fieldname": "subject",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Subject"
+  },
+  {
+   "fieldname": "column_break_lkhh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "outstanding",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "%"
+  },
+  {
+   "fieldname": "scheduled",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Scheduled"
+  },
+  {
+   "fieldname": "accomplished",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Accomplished"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-06-10 13:59:46.132816",
+ "modified_by": "Administrator",
+ "module": "ACGC",
+ "name": "CM",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

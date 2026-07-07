@@ -1,0 +1,74 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:MP-{YYYY}-{MM}-{####}",
+ "creation": "2026-06-10 12:37:41.540249",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "select_site",
+  "column_break_vojp",
+  "posting_date",
+  "column_break_eikw",
+  "upload"
+ ],
+ "fields": [
+  {
+   "fieldname": "select_site",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Select Site",
+   "options": "Site"
+  },
+  {
+   "fieldname": "column_break_eikw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "upload",
+   "fieldtype": "Attach",
+   "label": "Upload"
+  },
+  {
+   "default": "Today",
+   "fieldname": "posting_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Posting Date"
+  },
+  {
+   "fieldname": "column_break_vojp",
+   "fieldtype": "Column Break"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "make_attachments_public": 1,
+ "modified": "2026-06-15 13:06:02.294031",
+ "modified_by": "Administrator",
+ "module": "ACGC",
+ "name": "Monthly Progress Upload",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
